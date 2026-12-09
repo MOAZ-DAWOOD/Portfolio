@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Moaz Dawood — Computer Science Student interested in Artificial Intelligence and Web Development.">
+  <title>Moaz Dawood | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">M</span><span>Moaz Dawood</span></a>
+    <nav id="nav">
+      <a href="#home" data-en="Home" data-ar="الرئيسية">Home</a>
+      <a href="#about" data-en="About" data-ar="من أنا">About</a>
+      <a href="#skills" data-en="Skills" data-ar="المهارات">Skills</a>
+      <a href="#journey" data-en="Journey" data-ar="رحلتي">Journey</a>
+      <a href="#contact" data-en="Contact" data-ar="تواصل معي">Contact</a>
+    </nav>
+    <div class="top-actions">
+      <button class="round-btn language-btn" id="langBtn" aria-label="Switch language"><span class="language-flag" id="languageFlag">🇪🇬</span><span id="languageLabel">عربي</span></button>
+      <button class="round-btn theme-btn" id="themeBtn" aria-label="Switch theme"><span id="themeIcon">☾</span></button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <div class="status"><span class="status-dot"></span><span data-en="Computer Science Student" data-ar="طالب علوم حاسب">Computer Science Student</span></div>
+        <p class="eyebrow" data-en="HELLO, I'M" data-ar="أهلاً، أنا">HELLO, I'M</p>
+        <h1>MOAZ <span>DAWOOD</span></h1>
+        <h2 data-en="Computer Science Student" data-ar="طالب علوم الحاسب">Computer Science Student</h2>
+        <p class="hero-text" data-en="A second-year student at Mansoura University, interested in Artificial Intelligence, programming, and building useful technology." data-ar="طالب بالفرقة الثانية بكلية الحاسبات والمعلومات – جامعة المنصورة، مهتم بالذكاء الاصطناعي والبرمجة وبناء حلول تقنية مفيدة.">A second-year student at Mansoura University, interested in Artificial Intelligence, programming, and building useful technology.</p>
+        <div class="chips">
+          <span class="tech-chip"><svg class="tech-logo html-logo" viewBox="0 0 64 72" aria-hidden="true"><path d="M5 4h54l-5 57-22 7L10 61 5 4Z" fill="currentColor"/><path d="M18 17h29l-1 7H26l1 7h19l-3 20-11 4-12-4-1-10h8l1 5 5 1 4-2 1-7H20l-2-21Z" fill="#fff"/></svg>HTML</span>
+          <span class="tech-chip"><svg class="tech-logo css-logo" viewBox="0 0 64 72" aria-hidden="true"><path d="M5 4h54l-5 57-22 7L10 61 5 4Z" fill="currentColor"/><path d="M17 17h31l-1 7H25l1 7h20l-2 20-12 4-12-4-1-10h8l1 5 5 1 4-2 1-7H19l-2-21Z" fill="#fff"/></svg>CSS</span>
+          <span class="tech-chip"><svg class="tech-logo js-logo" viewBox="0 0 64 64" aria-hidden="true"><rect x="3" y="3" width="58" height="58" rx="8" fill="#f0d43a"/><text x="32" y="46" text-anchor="middle" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#222">JS</text></svg>JavaScript</span>
+          <span class="tech-chip"><svg class="tech-logo py-logo" viewBox="0 0 128 128" aria-hidden="true"><defs><linearGradient id="pyAc" gradientUnits="userSpaceOnUse" x1="70.252" y1="1237.476" x2="170.659" y2="1151.089" gradientTransform="matrix(.563 0 0 -.568 -29.215 707.817)"><stop offset="0" stop-color="#5A9FD4"/><stop offset="1" stop-color="#306998"/></linearGradient><linearGradient id="pyBc" gradientUnits="userSpaceOnUse" x1="209.474" y1="1098.811" x2="173.62" y2="1149.537" gradientTransform="matrix(.563 0 0 -.568 -29.215 707.817)"><stop offset="0" stop-color="#FFD43B"/><stop offset="1" stop-color="#FFE873"/></linearGradient></defs><path fill="url(#pyAc)" transform="translate(0 10.26)" d="M63.391 1.988c-4.222.02-8.252.379-11.8 1.007-10.45 1.846-12.346 5.71-12.346 12.837v9.411h24.693v3.137H29.977c-7.176 0-13.46 4.313-15.426 12.521-2.268 9.405-2.368 15.275 0 25.096 1.755 7.311 5.947 12.519 13.124 12.519h8.491V67.234c0-8.151 7.051-15.34 15.426-15.34h24.665c6.866 0 12.346-5.654 12.346-12.548V15.833c0-6.693-5.646-11.72-12.346-12.837-4.244-.706-8.645-1.027-12.866-1.008zM50.037 9.557c2.55 0 4.634 2.117 4.634 4.721 0 2.593-2.083 4.69-4.634 4.69-2.56 0-4.633-2.097-4.633-4.69-.001-2.604 2.073-4.721 4.633-4.721z"/><path fill="url(#pyBc)" transform="translate(0 10.26)" d="M91.682 28.38v10.966c0 8.5-7.208 15.655-15.426 15.655H51.591c-6.756 0-12.346 5.783-12.346 12.549v23.515c0 6.691 5.818 10.628 12.346 12.547 7.816 2.297 15.312 2.713 24.665 0 6.216-1.801 12.346-5.423 12.346-12.547v-9.412H63.938v-3.138h37.012c7.176 0 9.852-5.005 12.348-12.519 2.578-7.735 2.467-15.174 0-25.096-1.774-7.145-5.161-12.521-12.348-12.521h-9.268zM77.809 87.927c2.561 0 4.634 2.097 4.634 4.692 0 2.602-2.074 4.719-4.634 4.719-2.55 0-4.633-2.117-4.633-4.719 0-2.595 2.083-4.692 4.633-4.692z"/></svg>Python</span>
+          <span class="tech-chip"><svg class="tech-logo cs-logo" viewBox="0 0 128 128" aria-hidden="true"><path fill="#9B4F96" d="M115.4 30.7L67.1 2.9c-.8-.5-1.9-.7-3.1-.7-1.2 0-2.3.3-3.1.7l-48 27.9c-1.7 1-2.9 3.5-2.9 5.4v55.7c0 1.1.2 2.4 1 3.5l106.8-62c-.6-1.2-1.5-2.1-2.4-2.7z"/><path fill="#68217A" d="M10.7 95.3c.5.8 1.2 1.5 1.9 1.9l48.2 27.9c.8.5 1.9.7 3.1.7 1.2 0 2.3-.3 3.1-.7l48-27.9c1.7-1 2.9-3.5 2.9-5.4V36.1c0-.9-.1-1.9-.6-2.8l-106.6 62z"/><path fill="#fff" d="M85.3 76.1C81.1 83.5 73.1 88.5 64 88.5c-13.5 0-24.5-11-24.5-24.5s11-24.5 24.5-24.5c9.1 0 17.1 5 21.3 12.5l13-7.5c-6.8-11.9-19.6-20-34.3-20-21.8 0-39.5 17.7-39.5 39.5s17.7 39.5 39.5 39.5c14.6 0 27.4-8 34.2-19.8l-12.9-7.6zM97 66.2l.9-4.3h-4.2v-4.7h5.1L100 51h4.9l-1.2 6.1h3.8l1.2-6.1h4.8l-1.2 6.1h2.4v4.7h-3.3l-.9 4.3h4.2v4.7h-5.1l-1.2 6h-4.9l1.2-6h-3.8l-1.2 6h-4.8l1.2-6h-2.4v-4.7H97zm4.8 0h3.8l.9-4.3h-3.8l-.9 4.3z"/></svg>C#</span>
+          <span class="tech-chip"><svg class="tech-logo ai-logo" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><path d="M32 10v44M10 32h44M16 16l32 32M48 16 16 48"/></g><g fill="currentColor"><circle cx="32" cy="10" r="6"/><circle cx="32" cy="54" r="6"/><circle cx="10" cy="32" r="6"/><circle cx="54" cy="32" r="6"/><circle cx="16" cy="16" r="6"/><circle cx="48" cy="48" r="6"/><circle cx="48" cy="16" r="6"/><circle cx="16" cy="48" r="6"/><circle cx="32" cy="32" r="7"/></g></svg>Artificial Intelligence</span>
+        </div>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#contact" data-en="Let's Connect ↗" data-ar="تواصل معي ↗">Let's Connect ↗</a>
+          <a class="secondary-btn" href="mailto:moazdawood384@gmail.com" data-en="Send Email" data-ar="إرسال بريد">Send Email</a>
+          <a class="secondary-btn cv-btn" href="cv.pdf" download data-en="Download CV ↓" data-ar="تحميل السيرة الذاتية ↓">Download CV ↓</a>
+        </div>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/moaz-dawood-850305421" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a>
+          <a href="mailto:moazdawood384@gmail.com" aria-label="Email">✉</a>
+          <a href="https://wa.me/201067324970" target="_blank" rel="noreferrer" aria-label="WhatsApp"><svg class="wa-logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="photo-frame">
+          <img src="assets/moaz-photo.webp" alt="Portrait of Moaz Dawood">
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-heading reveal"><p class="eyebrow" data-en="GET TO KNOW ME" data-ar="تعرف عليّ">GET TO KNOW ME</p><h2 data-en="About <span>Me</span>" data-ar="نبذة <span>عني</span>">About <span>Me</span></h2></div>
+      <div class="about-card reveal">
+        <div class="quote-mark">“</div>
+        <p data-en="Hi, I'm MOAZ DAWOOD, a second-year Computer Science student at Mansoura University. I'm interested in Artificial Intelligence, programming, and building smart, problem-solving software. My goal is to grow into an AI Engineer and contribute to impactful technology." data-ar="مرحباً، أنا معاذ داود، طالب بالفرقة الثانية بكلية الحاسبات والمعلومات في جامعة المنصورة. أهتم بالذكاء الاصطناعي والبرمجة وتطوير برامج ذكية تساعد في حل المشكلات. هدفي أن أتطور لأصبح مهندس ذكاء اصطناعي وأساهم في بناء حلول تقنية مؤثرة.">Hi, I'm MOAZ DAWOOD, a second-year Computer Science student at Mansoura University. I'm interested in Artificial Intelligence, programming, and building smart, problem-solving software. My goal is to grow into an AI Engineer and contribute to impactful technology.</p>
+        <div class="about-foot"><span data-en="Curiosity • Learning • Building" data-ar="الشغف • التعلم • التطوير">Curiosity • Learning • Building</span><span>MOAZ DAWOOD</span></div>
+      </div>
+    </section>
+
+    <section class="skills section" id="skills">
+      <div class="section-heading reveal"><p class="eyebrow" data-en="WHAT I'M LEARNING" data-ar="ما أتعلمه">WHAT I'M LEARNING</p><h2 data-en="My <span>Skills</span>" data-ar="مهاراتي <span>التقنية</span>">My <span>Skills</span></h2><p data-en="The technologies and fields I'm currently exploring." data-ar="التقنيات والمجالات التي أتعلمها وأطور نفسي فيها حالياً.">The technologies and fields I'm currently exploring.</p></div>
+      <div class="skill-grid">
+        <article class="skill-card reveal"><div class="skill-icon html-icon"><svg viewBox="0 0 64 72" aria-hidden="true"><path d="M5 4h54l-5 57-22 7L10 61 5 4Z" fill="currentColor"/><path d="M18 17h29l-1 7H26l1 7h19l-3 20-11 4-12-4-1-10h8l1 5 5 1 4-2 1-7H20l-2-21Z" fill="#fff"/></svg></div><h3>HTML</h3><p data-en="Building the structure of web pages." data-ar="إنشاء هيكل صفحات الويب.">Building the structure of web pages.</p><div class="skill-track"><span style="width:75%"></span></div><small data-en="Currently learning" data-ar="في مرحلة التعلم">Currently learning</small></article>
+        <article class="skill-card reveal"><div class="skill-icon css-icon"><svg viewBox="0 0 64 72" aria-hidden="true"><path d="M5 4h54l-5 57-22 7L10 61 5 4Z" fill="currentColor"/><path d="M17 17h31l-1 7H25l1 7h20l-2 20-12 4-12-4-1-10h8l1 5 5 1 4-2 1-7H19l-2-21Z" fill="#fff"/></svg></div><h3>CSS</h3><p data-en="Styling layouts and responsive interfaces." data-ar="تنسيق الصفحات وتصميم واجهات متجاوبة.">Styling layouts and responsive interfaces.</p><div class="skill-track"><span style="width:65%"></span></div><small data-en="Currently learning" data-ar="في مرحلة التعلم">Currently learning</small></article>
+        <article class="skill-card reveal"><div class="skill-icon js-icon"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="8" fill="#f0d43a"/><text x="32" y="46" text-anchor="middle" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#222">JS</text></svg></div><h3>JavaScript</h3><p data-en="Adding interaction and dynamic behavior." data-ar="إضافة التفاعل والسلوك الديناميكي للمواقع.">Adding interaction and dynamic behavior.</p><div class="skill-track"><span style="width:45%"></span></div><small data-en="Currently learning" data-ar="في مرحلة التعلم">Currently learning</small></article>
+        <article class="skill-card reveal"><div class="skill-icon py-icon"><svg viewBox="0 0 128 128" aria-hidden="true"><defs><linearGradient id="pyAs" gradientUnits="userSpaceOnUse" x1="70.252" y1="1237.476" x2="170.659" y2="1151.089" gradientTransform="matrix(.563 0 0 -.568 -29.215 707.817)"><stop offset="0" stop-color="#5A9FD4"/><stop offset="1" stop-color="#306998"/></linearGradient><linearGradient id="pyBs" gradientUnits="userSpaceOnUse" x1="209.474" y1="1098.811" x2="173.62" y2="1149.537" gradientTransform="matrix(.563 0 0 -.568 -29.215 707.817)"><stop offset="0" stop-color="#FFD43B"/><stop offset="1" stop-color="#FFE873"/></linearGradient></defs><path fill="url(#pyAs)" transform="translate(0 10.26)" d="M63.391 1.988c-4.222.02-8.252.379-11.8 1.007-10.45 1.846-12.346 5.71-12.346 12.837v9.411h24.693v3.137H29.977c-7.176 0-13.46 4.313-15.426 12.521-2.268 9.405-2.368 15.275 0 25.096 1.755 7.311 5.947 12.519 13.124 12.519h8.491V67.234c0-8.151 7.051-15.34 15.426-15.34h24.665c6.866 0 12.346-5.654 12.346-12.548V15.833c0-6.693-5.646-11.72-12.346-12.837-4.244-.706-8.645-1.027-12.866-1.008zM50.037 9.557c2.55 0 4.634 2.117 4.634 4.721 0 2.593-2.083 4.69-4.634 4.69-2.56 0-4.633-2.097-4.633-4.69-.001-2.604 2.073-4.721 4.633-4.721z"/><path fill="url(#pyBs)" transform="translate(0 10.26)" d="M91.682 28.38v10.966c0 8.5-7.208 15.655-15.426 15.655H51.591c-6.756 0-12.346 5.783-12.346 12.549v23.515c0 6.691 5.818 10.628 12.346 12.547 7.816 2.297 15.312 2.713 24.665 0 6.216-1.801 12.346-5.423 12.346-12.547v-9.412H63.938v-3.138h37.012c7.176 0 9.852-5.005 12.348-12.519 2.578-7.735 2.467-15.174 0-25.096-1.774-7.145-5.161-12.521-12.348-12.521h-9.268zM77.809 87.927c2.561 0 4.634 2.097 4.634 4.692 0 2.602-2.074 4.719-4.634 4.719-2.55 0-4.633-2.117-4.633-4.719 0-2.595 2.083-4.692 4.633-4.692z"/></svg></div><h3>Python</h3><p data-en="Learning programming fundamentals and problem solving." data-ar="تعلم أساسيات البرمجة وحل المشكلات.">Learning programming fundamentals and problem solving.</p><div class="skill-track"><span style="width:40%"></span></div><small data-en="Currently learning" data-ar="في مرحلة التعلم">Currently learning</small></article>
+        <article class="skill-card reveal"><div class="skill-icon cs-icon"><svg viewBox="0 0 128 128" aria-hidden="true"><path fill="#9B4F96" d="M115.4 30.7L67.1 2.9c-.8-.5-1.9-.7-3.1-.7-1.2 0-2.3.3-3.1.7l-48 27.9c-1.7 1-2.9 3.5-2.9 5.4v55.7c0 1.1.2 2.4 1 3.5l106.8-62c-.6-1.2-1.5-2.1-2.4-2.7z"/><path fill="#68217A" d="M10.7 95.3c.5.8 1.2 1.5 1.9 1.9l48.2 27.9c.8.5 1.9.7 3.1.7 1.2 0 2.3-.3 3.1-.7l48-27.9c1.7-1 2.9-3.5 2.9-5.4V36.1c0-.9-.1-1.9-.6-2.8l-106.6 62z"/><path fill="#fff" d="M85.3 76.1C81.1 83.5 73.1 88.5 64 88.5c-13.5 0-24.5-11-24.5-24.5s11-24.5 24.5-24.5c9.1 0 17.1 5 21.3 12.5l13-7.5c-6.8-11.9-19.6-20-34.3-20-21.8 0-39.5 17.7-39.5 39.5s17.7 39.5 39.5 39.5c14.6 0 27.4-8 34.2-19.8l-12.9-7.6zM97 66.2l.9-4.3h-4.2v-4.7h5.1L100 51h4.9l-1.2 6.1h3.8l1.2-6.1h4.8l-1.2 6.1h2.4v4.7h-3.3l-.9 4.3h4.2v4.7h-5.1l-1.2 6h-4.9l1.2-6h-3.8l-1.2 6h-4.8l1.2-6h-2.4v-4.7H97zm4.8 0h3.8l.9-4.3h-3.8l-.9 4.3z"/></svg></div><h3>C#</h3><p data-en="Exploring object-oriented programming and application development." data-ar="استكشاف البرمجة كائنية التوجه وتطوير التطبيقات.">Exploring object-oriented programming and application development.</p><div class="skill-track"><span style="width:30%"></span></div><small data-en="Currently learning" data-ar="في مرحلة التعلم">Currently learning</small></article>
+        <article class="skill-card reveal"><div class="skill-icon ai-icon"><svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><path d="M32 9v46M9 32h46M15 15l34 34M49 15 15 49"/></g><g fill="currentColor"><circle cx="32" cy="9" r="6"/><circle cx="32" cy="55" r="6"/><circle cx="9" cy="32" r="6"/><circle cx="55" cy="32" r="6"/><circle cx="15" cy="15" r="6"/><circle cx="49" cy="49" r="6"/><circle cx="49" cy="15" r="6"/><circle cx="15" cy="49" r="6"/><circle cx="32" cy="32" r="7"/></g></svg></div><h3>Artificial Intelligence</h3><p data-en="Exploring intelligent systems and AI concepts." data-ar="استكشاف الأنظمة الذكية ومفاهيم الذكاء الاصطناعي.">Exploring intelligent systems and AI concepts.</p><div class="skill-track"><span style="width:30%"></span></div><small data-en="Area of interest" data-ar="مجال اهتمام">Area of interest</small></article>
+      </div>
+      <p class="note" data-en="Skill indicators are illustrative, not formal proficiency ratings." data-ar="مؤشرات المهارات توضيحية وليست تقييماً رسمياً لمستوى الإتقان.">Skill indicators are illustrative, not formal proficiency ratings.</p>
+    </section>
+
+    <section class="journey section" id="journey">
+      <div class="section-heading reveal"><p class="eyebrow" data-en="MY CURRENT FOCUS" data-ar="تركيزي الحالي">MY CURRENT FOCUS</p><h2 data-en="Learning <span>Journey</span>" data-ar="رحلتي في <span>التعلم</span>">Learning <span>Journey</span></h2><p data-en="Every developer starts somewhere. I'm building my foundation step by step." data-ar="كل مطور بيبدأ من نقطة. وأنا ببني أساس قوي خطوة بخطوة.">Every developer starts somewhere. I'm building my foundation step by step.</p></div>
+      <div class="journey-grid">
+        <article class="journey-card reveal"><span class="journey-number">01</span><div class="journey-icon">⌘</div><h3 data-en="Web Development" data-ar="تطوير الويب">Web Development</h3><p data-en="Learning to create responsive, accessible, and interactive websites." data-ar="تعلم إنشاء مواقع متجاوبة وسهلة الاستخدام وتفاعلية.">Learning to create responsive, accessible, and interactive websites.</p><span class="label" data-en="In progress" data-ar="مستمر في التعلم">In progress</span></article>
+        <article class="journey-card reveal"><span class="journey-number">02</span><div class="journey-icon">✧</div><h3 data-en="Artificial Intelligence" data-ar="الذكاء الاصطناعي">Artificial Intelligence</h3><p data-en="Developing my knowledge of AI and the foundations behind intelligent applications." data-ar="تطوير معرفتي بالذكاء الاصطناعي والأسس التي تقوم عليها التطبيقات الذكية.">Developing my knowledge of AI and the foundations behind intelligent applications.</p><span class="label" data-en="Long-term goal" data-ar="هدف مستقبلي">Long-term goal</span></article>
+        <article class="journey-card reveal"><span class="journey-number">03</span><div class="journey-icon">↗</div><h3 data-en="First Projects" data-ar="أول مشروعاتي">First Projects</h3><p data-en="I'm preparing to turn what I learn into practical projects. This space will showcase them as they are completed." data-ar="أستعد لتحويل ما أتعلمه إلى مشروعات عملية، وهنا هنعرضها أول ما تكتمل.">I'm preparing to turn what I learn into practical projects. This space will showcase them as they are completed.</p><span class="label" data-en="Coming soon" data-ar="قريباً">Coming soon</span></article>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-en="LET'S WORK TOGETHER" data-ar="خلينا نبدأ مع بعض">LET'S WORK TOGETHER</p>
+        <h2 data-en="Have a project in <span>mind?</span>" data-ar="عندك فكرة أو <span>طلب؟</span>">Have a project in <span>mind?</span></h2>
+        <p data-en="Tell me a little about what you need, and I'll get back to you." data-ar="اكتبلي تفاصيل بسيطة عن اللي محتاجه، وهتواصل معاك.">Tell me a little about what you need, and I'll get back to you.</p>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-info reveal">
+          <span class="contact-kicker" data-en="CONTACT DETAILS" data-ar="بيانات التواصل">CONTACT DETAILS</span>
+          <h3 data-en="Let's talk about your idea." data-ar="خلينا نتكلم عن فكرتك.">Let's talk about your idea.</h3>
+          <p data-en="Whether you have a question, an opportunity, or a project request, you're welcome to reach out." data-ar="سواء عندك سؤال أو فرصة أو طلب لتنفيذ مشروع، يسعدني تواصلك.">Whether you have a question, an opportunity, or a project request, you're welcome to reach out.</p>
+          <a class="contact-method" href="mailto:moazdawood384@gmail.com"><span class="method-icon">✉</span><span><small data-en="EMAIL ME" data-ar="البريد الإلكتروني">EMAIL ME</small><strong>moazdawood384@gmail.com</strong></span><b>↗</b></a>
+          <a class="contact-method" href="https://wa.me/201067324970" target="_blank" rel="noreferrer"><span class="method-icon whatsapp-method"><svg class="wa-logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></span><span><small data-en="WHATSAPP" data-ar="واتساب">WHATSAPP</small><strong data-en="Chat with me on WhatsApp" data-ar="كلمني على واتساب">Chat with me on WhatsApp</strong></span><b>↗</b></a>
+          <a class="contact-method" href="https://www.linkedin.com/in/moaz-dawood-850305421" target="_blank" rel="noreferrer"><span class="method-icon">in</span><span><small>LINKEDIN</small><strong data-en="Connect with me" data-ar="تواصل معي على لينكدإن">Connect with me</strong></span><b>↗</b></a>
+          <div class="contact-note" data-en="I usually reply as soon as I can." data-ar="هرد عليك في أقرب وقت أقدر عليه.">I usually reply as soon as I can.</div>
+        </div>
+        <form class="request-form reveal" id="requestForm">
+          <div class="form-heading"><span data-en="SERVICE REQUEST" data-ar="طلب خدمة">SERVICE REQUEST</span><h3 data-en="Tell me what you need" data-ar="قولّي محتاج إيه">Tell me what you need</h3><p data-en="Fill in the details below. Submit will open WhatsApp with your request ready to send." data-ar="املى البيانات، وزر الإرسال هيفتح واتساب برسالتك جاهزة للمراجعة والإرسال.">Fill in the details below. Submit will open WhatsApp with your request ready to send.</p></div>
+          <div class="form-grid">
+            <label><span data-en="Your name *" data-ar="اسمك *">Your name *</span><input name="name" type="text" autocomplete="name" placeholder="Full name" data-placeholder-en="Full name" data-placeholder-ar="الاسم بالكامل" required></label>
+            <label><span data-en="Email address *" data-ar="البريد الإلكتروني *">Email address *</span><input name="email" type="email" autocomplete="email" placeholder="name@example.com" data-placeholder-en="name@example.com" data-placeholder-ar="name@example.com" required></label>
+            <label><span data-en="WhatsApp number (optional)" data-ar="رقم واتساب (اختياري)">WhatsApp number (optional)</span><input name="phone" type="tel" autocomplete="tel" placeholder="Your phone number" data-placeholder-en="Your phone number" data-placeholder-ar="رقم تليفونك" ></label>
+            <label><span data-en="What do you need? *" data-ar="نوع الطلب *">What do you need? *</span><select name="service" required><option value="" data-en="Choose a service" data-ar="اختار نوع الطلب">Choose a service</option><option value="Website / Portfolio" data-en="Website / Portfolio" data-ar="موقع إلكتروني / Portfolio">Website / Portfolio</option><option value="Frontend development" data-en="Frontend development" data-ar="تطوير واجهات Frontend">Frontend development</option><option value="UI design" data-en="UI design" data-ar="تصميم واجهات UI">UI design</option><option value="University / learning project" data-en="University / learning project" data-ar="مشروع جامعي / تعليمي">University / learning project</option><option value="Other" data-en="Other" data-ar="طلب آخر">Other</option></select></label>
+            <label class="full-field"><span data-en="Project details *" data-ar="تفاصيل الطلب *">Project details *</span><textarea name="details" rows="5" placeholder="Describe what you have in mind..." data-placeholder-en="Describe what you have in mind..." data-placeholder-ar="اشرح فكرتك أو المطلوب بالتفصيل..." required></textarea></label>
+          </div>
+          <button class="submit-request" type="submit"><span data-en="Submit Request" data-ar="إرسال الطلب">Submit Request</span><b>↗</b></button>
+          <p class="form-privacy" data-en="Your details are not stored on this website. WhatsApp opens so you can review and send the request yourself." data-ar="بياناتك مش بتتخزن على الموقع. واتساب هيفتح علشان تراجع الطلب وتبعته بنفسك.">Your details are not stored on this website. WhatsApp opens so you can review and send the request yourself.</p>
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <aside class="moaz-assistant" id="moazAssistant" aria-label="Moaz virtual assistant">
+    <div class="assistant-bubble" id="assistantBubble">
+      <p id="assistantMessage" data-en="Hi! I'm Moaz. Welcome to my portfolio!" data-ar="أهلاً! أنا معاذ. نورت البورتفوليو بتاعي!">Hi! I'm Moaz. Welcome to my portfolio!</p>
+
+    </div>
+    <button class="assistant-character" id="assistantCharacter" type="button" aria-label="Meet Moaz">
+      <span class="frames" id="assistantFrames" role="img" aria-label="Cartoon assistant based on Moaz">
+        <img data-f="A0" class="on" src="assets/bot-talkA0.webp" alt="">
+        <img data-f="A1" src="assets/bot-talkA1.webp" alt="">
+        <img data-f="B1" src="assets/bot-talkB1.webp" alt="">
+        <img data-f="WB" src="assets/bot-wave-base.webp" alt="">
+        <img data-f="WH" class="wave-hand" src="assets/bot-wave-hand.webp" alt="">
+      </span>
+    </button>
+  </aside>
+  <a class="floating-whatsapp" href="https://wa.me/201067324970" target="_blank" rel="noreferrer" aria-label="Chat with Moaz on WhatsApp" title="WhatsApp">
+    <svg class="wa-logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+  </a>
+  <aside class="social-rail" aria-label="Quick contact links">
+    <a href="https://www.linkedin.com/in/moaz-dawood-850305421" target="_blank" rel="noreferrer" aria-label="LinkedIn" title="LinkedIn">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3.5a2.2 2.2 0 1 1 0 4.4 2.2 2.2 0 0 1 0-4.4ZM3.3 9.4h3.8v11.3H3.3V9.4Zm6.1 0H13v1.5h.1c.5-.9 1.7-1.9 3.5-1.9 3.8 0 4.5 2.5 4.5 5.7v6h-3.8v-5.3c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9v5.4H9.4V9.4Z"/></svg>
+    </a>
+    <a href="mailto:moazdawood384@gmail.com" aria-label="Email" title="Email">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.5h17A1.5 1.5 0 0 1 22 7v10a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 17V7a1.5 1.5 0 0 1 1.5-1.5Zm.2 2 8.3 6.1 8.3-6.1H3.7Zm16.3 9V9.4l-7.4 5.4a1 1 0 0 1-1.2 0L4 9.4v7.1h16Z"/></svg>
+    </a>
+    <a href="https://wa.me/201067324970" target="_blank" rel="noreferrer" aria-label="WhatsApp" title="WhatsApp">
+      <svg class="wa-logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    </a>
+  </aside>
+<footer><span>© <span id="year"></span> MOAZ DAWOOD</span><span data-en="Designed with curiosity." data-ar="صُنع بشغف التعلم.">Designed with curiosity.</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
